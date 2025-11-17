@@ -29,7 +29,7 @@ and **Area Charts** to compare job counts and track trends over time.
 
     ### Page 1 : High-Level Market View
 
-    ![Dashboard Page 1](images/project1_page1.png)
+    ![Dashboard Page 1](/Images/project1_page1.png)
 
     This is your mission control for tie data job market. It showcases key KPIs like total job count, median salaries, and top job titles to give you a quick understanding of what's happening in the job market at a glance.
 
